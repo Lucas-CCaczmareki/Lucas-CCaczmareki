@@ -42,8 +42,10 @@ Curto programação, algoritmos e desenvolvimento de jogos.
   [**Redes**](https://github.com/Lucas-CCaczmareki/Redes)<br>
   Rede local em VMs: gateway, DHCP, DNS, web, Samba e e-mail
   
-  [**AED3**](https://github.com/Lucas-CCaczmareki/AED3)<br>
-    TSP, criptoanálise e Campo Minado com Monte Carlo
+  **Algoritmos e Estruturas de Dados**
+  - [**AED1**](https://github.com/Lucas-CCaczmareki/AED1): pilha, fila, fila de prioridade, lista encadeada e árvore AVL em C, além de exercícios do LeetCode
+  - [**AED2**](https://github.com/Lucas-CCaczmareki/AED2): Trie, hash, B-Tree persistente em disco, compressão de Huffman, algoritmos gulosos e grafos/TSP
+  - [**AED3**](https://github.com/Lucas-CCaczmareki/AED3): duas soluções pro TSP, criptoanálise e resolvedor de Campo Minado com Monte Carlo
   
   </td>
   <td valign="top" width="45%" align="center">
