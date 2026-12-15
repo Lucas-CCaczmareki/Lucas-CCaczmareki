@@ -2,7 +2,8 @@
 
 Curto programação, algoritmos e desenvolvimento de jogos.
 - **Ciência da Computação** @ [UFPel](https://portal.ufpel.edu.br/) (em andamento)
-- **Técnico em Automação Industrial** @ IFSul Camaquã: Arduino, CLP, circuitos elétricos e placas no KiCad
+- **Técnico em Automação Industrial** @ [IFSul Camaquã](https://www.ifsul.edu.br/camaqua)
+- [LinkedIn](https://www.linkedin.com/in/lucas-cavallin-caczmareki/)
 
 ---
 
