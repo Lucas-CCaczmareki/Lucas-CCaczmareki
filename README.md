@@ -1,4 +1,4 @@
-### *Hello there!* 👋
+### *Hello there!*
 
 Estudante de **Ciência da Computação na UFPel**. 
 Curto programação, algoritmos e desenvolvimento de jogos.
@@ -7,11 +7,11 @@ Curto programação, algoritmos e desenvolvimento de jogos.
 
 ### 🛠️ Tecnologias
 
-[![Skills](https://skillicons.dev/icons?i=c,cpp,java,python,haskell,godot,qt,spring,postgres,linux&theme=dark)](https://skillicons.dev)
+[![Skills](https://skillicons.dev/icons?i=c,cpp,java,python,godot,qt,spring,postgres,linux,haskell&theme=dark)](https://skillicons.dev)
 
 ---
 
-### 🚀 Projetos em destaque
+### Projetos em destaque
 
 | Projeto | Sobre |
 |---|---|
@@ -23,7 +23,5 @@ Curto programação, algoritmos e desenvolvimento de jogos.
 
 ---
 
-### 📊 Estatísticas
-
-<img height="160" src="https://github-readme-stats.vercel.app/api?username=Lucas-CCaczmareki&show_icons=true&theme=tokyonight&hide_border=true">
+### Estatísticas
 <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Lucas-CCaczmareki&layout=compact&theme=tokyonight&hide_border=true">
